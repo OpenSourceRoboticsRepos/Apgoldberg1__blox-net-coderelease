@@ -1,0 +1,102 @@
+[
+  {
+    "name": "leg0",
+    "shape": "cuboid",
+    "dimensions": {
+      "x": 25,
+      "y": 25,
+      "z": 50
+    },
+    "color": [
+      0.55,
+      0.35,
+      0.15,
+      1
+    ],
+    "position": {
+      "x": 32.5,
+      "y": 22.5
+    },
+    "yaw": 0
+  },
+  {
+    "name": "leg1",
+    "shape": "cuboid",
+    "dimensions": {
+      "x": 25,
+      "y": 25,
+      "z": 50
+    },
+    "color": [
+      0.55,
+      0.35,
+      0.15,
+      1
+    ],
+    "position": {
+      "x": 32.5,
+      "y": -22.5
+    },
+    "yaw": 0
+  },
+  {
+    "name": "leg2",
+    "shape": "cuboid",
+    "dimensions": {
+      "x": 25,
+      "y": 25,
+      "z": 50
+    },
+    "color": [
+      0.55,
+      0.35,
+      0.15,
+      1
+    ],
+    "position": {
+      "x": -32.5,
+      "y": 22.5
+    },
+    "yaw": 0
+  },
+  {
+    "name": "leg3",
+    "shape": "cuboid",
+    "dimensions": {
+      "x": 25,
+      "y": 25,
+      "z": 50
+    },
+    "color": [
+      0.55,
+      0.35,
+      0.15,
+      1
+    ],
+    "position": {
+      "x": -32.5,
+      "y": -22.5
+    },
+    "yaw": 0
+  },
+  {
+    "name": "tabletop",
+    "shape": "cuboid",
+    "dimensions": {
+      "x": 90,
+      "y": 70,
+      "z": 20
+    },
+    "color": [
+      0.55,
+      0.35,
+      0.15,
+      1
+    ],
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "yaw": 0
+  }
+]

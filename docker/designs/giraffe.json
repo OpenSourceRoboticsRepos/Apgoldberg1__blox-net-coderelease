@@ -1,0 +1,158 @@
+[
+  {
+    "name": "leg0",
+    "shape": "cylinder",
+    "dimensions": {
+      "radius": 20,
+      "height": 40
+    },
+    "color": [
+      0.95,
+      0.8,
+      0.2,
+      1
+    ],
+    "position": {
+      "x": 25,
+      "y": 21
+    },
+    "yaw": 0
+  },
+  {
+    "name": "leg1",
+    "shape": "cylinder",
+    "dimensions": {
+      "radius": 20,
+      "height": 40
+    },
+    "color": [
+      0.95,
+      0.8,
+      0.2,
+      1
+    ],
+    "position": {
+      "x": 25,
+      "y": -21
+    },
+    "yaw": 0
+  },
+  {
+    "name": "leg2",
+    "shape": "cylinder",
+    "dimensions": {
+      "radius": 20,
+      "height": 40
+    },
+    "color": [
+      0.95,
+      0.8,
+      0.2,
+      1
+    ],
+    "position": {
+      "x": -25,
+      "y": 21
+    },
+    "yaw": 0
+  },
+  {
+    "name": "leg3",
+    "shape": "cylinder",
+    "dimensions": {
+      "radius": 20,
+      "height": 40
+    },
+    "color": [
+      0.95,
+      0.8,
+      0.2,
+      1
+    ],
+    "position": {
+      "x": -25,
+      "y": -21
+    },
+    "yaw": 0
+  },
+  {
+    "name": "body",
+    "shape": "cuboid",
+    "dimensions": {
+      "x": 90,
+      "y": 70,
+      "z": 20
+    },
+    "color": [
+      0.95,
+      0.8,
+      0.2,
+      1
+    ],
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "yaw": 0
+  },
+  {
+    "name": "neck_lower",
+    "shape": "cuboid",
+    "dimensions": {
+      "x": 25,
+      "y": 25,
+      "z": 50
+    },
+    "color": [
+      0.95,
+      0.8,
+      0.2,
+      1
+    ],
+    "position": {
+      "x": 32.5,
+      "y": 0
+    },
+    "yaw": 0
+  },
+  {
+    "name": "neck_upper",
+    "shape": "cuboid",
+    "dimensions": {
+      "x": 25,
+      "y": 25,
+      "z": 50
+    },
+    "color": [
+      0.95,
+      0.8,
+      0.2,
+      1
+    ],
+    "position": {
+      "x": 32.5,
+      "y": 0
+    },
+    "yaw": 0
+  },
+  {
+    "name": "head",
+    "shape": "cuboid",
+    "dimensions": {
+      "x": 50,
+      "y": 25,
+      "z": 25
+    },
+    "color": [
+      0.55,
+      0.35,
+      0.15,
+      1
+    ],
+    "position": {
+      "x": 40,
+      "y": 0
+    },
+    "yaw": 0
+  }
+]
