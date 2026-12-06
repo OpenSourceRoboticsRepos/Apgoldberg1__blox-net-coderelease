@@ -108,7 +108,8 @@ upstream drift the bridge became unstable (0.00). The full run took about 4 minu
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/ICRA/2025/repos/Apgoldberg1__blox-net-coderelease
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/Apgoldberg1__blox-net-coderelease.git
+cd Apgoldberg1__blox-net-coderelease
 docker build --progress=plain -t osrr/apgoldberg1__blox-net-coderelease:demo .
 docker run --rm --name osrr_bloxnet -u $(id -u):$(id -g) -v $PWD/out:/out osrr/apgoldberg1__blox-net-coderelease:demo
 # options: -e MC_TRIALS=30 -e MC_SIGMA_MM=2.0 -e DESIGNS=sign_marginal,table
