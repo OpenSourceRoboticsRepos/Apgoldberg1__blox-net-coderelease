@@ -4,23 +4,23 @@ year: 2025
 repo: Apgoldberg1__blox-net-coderelease
 url: https://github.com/Apgoldberg1/blox-net-coderelease
 commit: 9c42c63
-paper: Blox-Net: Generative Design-for-Robot-Assembly Using VLM Supervision, Physics Simulation, and a Robot with Reset
+paper: "Blox-Net: Generative Design-for-Robot-Assembly Using VLM Supervision, Physics Simulation, and a Robot with Reset"
 languages: Python
 ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, .dockerignore, docker/demo/run_demo.py, docker/designs/*.json (6 designs)
 base_image: python:3.10-slim-bookworm
-gpu_required: no
+gpu_required: "no"
 data: bundled (blocksets/printed_blocks.json) + 6 hand-written designs in the VLM output JSON format (no VLM-generated designs are shipped)
 demo: CPU PyBullet sequential stability_check + upstream Monte-Carlo perturbation redesign on 6 designs, with a 2 mm placement-noise robustness metric before/after redesign
 run_command: docker build --progress=plain -t osrr/apgoldberg1__blox-net-coderelease:demo . && docker run --rm --name osrr_bloxnet -u $(id -u):$(id -g) -v $PWD/out:/out osrr/apgoldberg1__blox-net-coderelease:demo
 result: partial
-result_detail: 6 designs: 5 stable, deliberately unstable one flagged; perturbation redesign ran on 5; robustness (30 trials, 2 mm noise) marginal sign 0.67->0.93, bridge 1.00->0.70, others unchanged (0.97-1.00); upstream needs_perturbation drifts blocks 12 mm; VLM generation/robot not reproducible
+result_detail: "6 designs: 5 stable, deliberately unstable one flagged; perturbation redesign ran on 5; robustness (30 trials, 2 mm noise) marginal sign 0.67->0.93, bridge 1.00->0.70, others unchanged (0.97-1.00); upstream needs_perturbation drifts blocks 12 mm; VLM generation/robot not reproducible"
 fixes: no Dockerfile (added); pyvista omitted and opencv-python-headless used; no designs bundled so hand-written designs in VLM JSON schema were used; scripts/perturb_objects.py imports non-existent perturb_object (bypassed); needs_perturbation side effect (block left ~4 mm off per pass) reported and also run with a position-restoring wrapper
 image_size: 1.23 GB
 build_minutes: 12
 work_minutes: 45
-date: 2026-12-06
+date: "2026-12-06"
 ---
 
 ## Summary
